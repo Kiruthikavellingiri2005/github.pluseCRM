@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary:blue;
+    --background:whitesmoke;
+    --text:black;
+    --border:lightgray;
+    --spacing: 16px;
+    --radius: 8px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+header {
+    background: white;
+    padding: 20px 8%;
+}
+
+header h2 {
+    color: var(--primary);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.signup, .summary {
+    background: white;
+    padding: 30px;
+    border-radius: var(--radius);
+}
+
+.signup h1 {
+    margin-bottom: 10px;
+}
+
+.signup p {
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 16px;
+}
+
+form input:focus {
+    outline: 2px solid var(--primary);
+    border-color: var(--primary);
+}
+
+form input:user-invalid {
+    border: 2px solid red;
+}
+
+form input:user-valid {
+    border: 2px solid green;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background:blue;
+}
+
+button:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+
+.summary h2 {
+    margin-bottom: 25px;
+}
+
+.summary h3 {
+    margin-bottom: 15px;
+}
+
+.summary h1 {
+    color: var(--primary);
+    margin: 20px 0;
+}
+
+.summary p {
+    margin: 18px 0;
+}
+
+.security {
+    margin-top: 20px;
+    color: green;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        margin: 20px auto;
+    }
+
+    .summary {
+        order: 2;
+    }
+}
